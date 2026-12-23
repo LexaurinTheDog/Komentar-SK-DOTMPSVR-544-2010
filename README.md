@@ -4,10 +4,11 @@ Odborný komentár k slovenskému zákonu č. 544/2010 Z. z. Zákon upravuje **�
 
 Komentár obsahuje **31 jednotiek** (§ 1 – § 18 vrátane vložených paragrafov) v **2 kapitolách**. Pri každej jednotke je uvedené doslovné znenie a vecný výklad.
 
-- **Konsolidované znenie účinné od:** 1. 1. 2026 (verzia `20260101`, účinná do 30. 12. 2026; stav ku dňu 20. 12. 2026)
-- **Zdroj (verzia):** [static.slov-lex.sk/static/SK/ZZ/2010/544/20260101.html](https://static.slov-lex.sk/static/SK/ZZ/2010/544/20260101.html)
-- **Zdroj (PDF):** [ZZ_2010_544_20260101.pdf](https://static.slov-lex.sk/static/pdf/SK/ZZ/2010/544/ZZ_2010_544_20260101.pdf)
-- **Budúce znenia:** Slov-Lex ku dňu spracovania eviduje budúce znenia účinné od 31. 12. 2026 (zákon č. 406/2025 Z. z.), od 1. 1. 2027 a od 1. 12. 2027 (zákon č. 315/2026 Z. z.). Komentár ich obsah nevykladá.
+- **Konsolidované znenie účinné od:** 1. 1. 2027 (verzia `20270101`, účinná do 30. 11. 2027; stav ku dňu 23. 12. 2026)
+- **Zdroj (verzia):** [static.slov-lex.sk/static/SK/ZZ/2010/544/20270101.html](https://static.slov-lex.sk/static/SK/ZZ/2010/544/20270101.html)
+- **Zdroj (PDF):** [ZZ_2010_544_20270101.pdf](https://static.slov-lex.sk/static/pdf/SK/ZZ/2010/544/ZZ_2010_544_20270101.pdf)
+- **Aktualizácia:** Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027; prepracované boli ustanovenia § 3, § 4, § 5, § 6, § 7, § 8 a § 11. Pre obdobie do 31. 12. 2026 sa uplatňuje predchádzajúce znenie.
+- **Budúce znenia:** Slov-Lex ku dňu spracovania eviduje budúce znenie účinné od 1. 12. 2027 (verzia `20271201`, zákon č. 315/2026 Z. z.). Komentár jeho obsah nevykladá.
 
 ## Obsah
 

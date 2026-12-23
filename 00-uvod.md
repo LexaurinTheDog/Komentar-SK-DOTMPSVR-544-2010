@@ -18,10 +18,11 @@ Charakteristické znaky zákona sú:
 
 - **Číslo a názov:** 544/2010 Z. z., zákon o dotáciách v pôsobnosti Ministerstva práce, sociálnych vecí a rodiny Slovenskej republiky
 - **Účinnosť:** 1. januára 2011
-- **Novely podľa histórie predpisu na Slov-Lexe:** zákony č. 393/2012 Z. z., 96/2013 Z. z., 177/2018 Z. z., 375/2018 Z. z., 222/2019 Z. z., 89/2020 Z. z., 417/2020 Z. z., 257/2021 Z. z., 232/2022 Z. z., 65/2023 Z. z., 172/2023 Z. z., 280/2023 Z. z., 84/2024 Z. z. a 406/2025 Z. z.
-- **Konsolidované znenie, z ktorého komentár vychádza:** účinné od 1. 1. 2026 do 30. 12. 2026 (verzia `20260101`), účinné ku dňu spracovania 20. 12. 2026
-- **Zdroj:** [Slov-Lex, verzia 20260101](https://static.slov-lex.sk/static/SK/ZZ/2010/544/20260101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2010/544/ZZ_2010_544_20260101.pdf)
-- **Budúce znenia:** Slov-Lex eviduje znenie účinné od 31. 12. 2026 (zákon č. 406/2025 Z. z.) a znenia účinné od 1. 1. 2027 a od 1. 12. 2027 (zákon č. 315/2026 Z. z.). Ich obsah tento komentár nevykladá; pri aplikácii po 30. 12. 2026 treba vychádzať z aktuálneho znenia.
+- **Novely podľa histórie predpisu na Slov-Lexe:** zákony č. 393/2012 Z. z., 96/2013 Z. z., 177/2018 Z. z., 375/2018 Z. z., 222/2019 Z. z., 89/2020 Z. z., 417/2020 Z. z., 257/2021 Z. z., 232/2022 Z. z., 65/2023 Z. z., 172/2023 Z. z., 280/2023 Z. z., 84/2024 Z. z., 406/2025 Z. z. a 315/2026 Z. z.
+- **Konsolidované znenie, z ktorého komentár vychádza:** účinné od 1. 1. 2027 do 30. 11. 2027 (verzia `20270101`), stav ku dňu 23. 12. 2026
+- **Zdroj:** [Slov-Lex, verzia 20270101](https://static.slov-lex.sk/static/SK/ZZ/2010/544/20270101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2010/544/ZZ_2010_544_20270101.pdf)
+- **Aktualizácia:** Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027; prepracované boli ustanovenia § 3, § 4, § 5, § 6, § 7, § 8 a § 11. Pre obdobie do 31. 12. 2026 sa uplatňuje predchádzajúce znenie.
+- **Budúce znenia:** Slov-Lex eviduje znenie účinné od 1. 12. 2027 (verzia `20271201`, zákon č. 315/2026 Z. z.). Jeho obsah tento komentár nevykladá; pri aplikácii po 30. 11. 2027 treba vychádzať z aktuálneho znenia.
 
 ## Systematika zákona
 

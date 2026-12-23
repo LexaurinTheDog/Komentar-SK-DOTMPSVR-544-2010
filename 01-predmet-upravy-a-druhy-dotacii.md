@@ -60,9 +60,9 @@ Názvy jednotlivých druhov dotácií sa v ďalšom texte zákona používajú a
 
 > (1) Dotáciu na podporu rozvoja sociálnych služieb poskytovaných podľa osobitného predpisu[2] a dotáciu na podporu vykonávania opatrení sociálnoprávnej ochrany detí a sociálnej kurately vykonávaných podľa osobitného predpisu[3] možno poskytnúť na
 >
-> a) mzdu alebo plat zamestnanca, ktorý priamo vykonáva špecializované sociálne poradenstvo[4] ako samostatnú odbornú činnosť, sociálnu rehabilitáciu[5] ako samostatnú odbornú činnosť, ktorý poskytuje pomoc pri osobnej starostlivosti o dieťa, poskytuje podporu zosúlaďovania rodinného života a pracovného života,[6] alebo ktorý priamo vykonáva opatrenia sociálnoprávnej ochrany detí a sociálnej kurately, okrem mzdy alebo platu zamestnanca zariadenia sociálnoprávnej ochrany detí a sociálnej kurately,
+> a) mzdu alebo plat zamestnanca, ktorý priamo vykonáva špecializované sociálne poradenstvo[4] ako samostatnú odbornú činnosť, sociálnu rehabilitáciu[5] ako samostatnú odbornú činnosť, rozvoj rodičovských zručností[5a] ako samostatnú odbornú činnosť, ktorý poskytuje pomoc pri osobnej starostlivosti o dieťa, poskytuje podporu zosúlaďovania rodinného života a pracovného života,[6] alebo ktorý priamo vykonáva opatrenia sociálnoprávnej ochrany detí a sociálnej kurately, okrem mzdy alebo platu zamestnanca zariadenia sociálnoprávnej ochrany detí a sociálnej kurately,
 >
-> b) odmenu zamestnanca, ktorý priamo vykonáva špecializované sociálne poradenstvo[4] ako samostatnú odbornú činnosť, sociálnu rehabilitáciu[5] ako samostatnú odbornú činnosť, ktorý poskytuje pomoc pri osobnej starostlivosti o dieťa, poskytuje podporu zosúlaďovania rodinného života a pracovného života,[6] alebo ktorý priamo vykonáva opatrenia sociálnoprávnej ochrany detí a sociálnej kurately, dohodnutú v dohode o vykonaní práce alebo v dohode o pracovnej činnosti, okrem odmeny zamestnanca, ktorý vykonáva dohodnuté opatrenie sociálnoprávnej ochrany detí a sociálnej kurately v zariadení sociálnoprávnej ochrany detí a sociálnej kurately,
+> b) odmenu zamestnanca, ktorý priamo vykonáva špecializované sociálne poradenstvo[4] ako samostatnú odbornú činnosť, sociálnu rehabilitáciu[5] ako samostatnú odbornú činnosť, rozvoj rodičovských zručností[5a] ako samostatnú odbornú činnosť, ktorý poskytuje pomoc pri osobnej starostlivosti o dieťa, poskytuje podporu zosúlaďovania rodinného života a pracovného života,[6] alebo ktorý priamo vykonáva opatrenia sociálnoprávnej ochrany detí a sociálnej kurately, dohodnutú v dohode o vykonaní práce alebo v dohode o pracovnej činnosti, okrem odmeny zamestnanca, ktorý vykonáva dohodnuté opatrenie sociálnoprávnej ochrany detí a sociálnej kurately v zariadení sociálnoprávnej ochrany detí a sociálnej kurately,
 >
 > c) preddavok na poistné na povinné verejné zdravotné poistenie[7] platený zamestnávateľom,
 >
@@ -138,6 +138,8 @@ Názvy jednotlivých druhov dotácií sa v ďalšom texte zákona používajú a
 
 *Poznámka pod čiarou:* [5] § 21 zákona č. 448/2008 Z. z.
 
+*Poznámka pod čiarou:* [5a] § 23c zákona č. 448/2008 Z. z. v znení zákona č. 406/2025 Z. z.
+
 *Poznámka pod čiarou:* [6] § 31 zákona č. 448/2008 Z. z.
 
 *Poznámka pod čiarou:* [7] § 16 zákona č. 580/2004 Z. z. o zdravotnom poistení a o zmene a doplnení zákona č. 95/2002 Z. z. o poisťovníctve a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
@@ -188,15 +190,17 @@ Názvy jednotlivých druhov dotácií sa v ďalšom texte zákona používajú a
 
 Ustanovenie § 3 upravuje spoločne dve príbuzné dotácie – na **podporu rozvoja sociálnych služieb** poskytovaných podľa zákona č. 448/2008 Z. z. o sociálnych službách (poznámka [2]) a na **podporu vykonávania opatrení sociálnoprávnej ochrany detí a sociálnej kurately** podľa zákona č. 305/2005 Z. z. (poznámka [3]). Ide o najrozsiahlejšiu a najpodrobnejšie regulovanú dotáciu zákona.
 
-**Odsek 1** taxatívne vymedzuje oprávnené výdavky. Písmená a) až d) pokrývajú osobné náklady: mzdu alebo plat a odmenu z dohôd o prácach vykonávaných mimo pracovného pomeru zamestnanca, ktorý **priamo** vykonáva špecializované sociálne poradenstvo alebo sociálnu rehabilitáciu ako samostatnú odbornú činnosť, poskytuje pomoc pri osobnej starostlivosti o dieťa a podporu zosúlaďovania rodinného a pracovného života alebo priamo vykonáva opatrenia sociálnoprávnej ochrany detí a sociálnej kurately, a k nim odvody platené zamestnávateľom. Vylúčené sú mzdy a odmeny zamestnancov zariadenia sociálnoprávnej ochrany detí a sociálnej kurately. Písmená e) až k) upravujú kapitálové a vecné výdavky: materiálno-technické vybavenie (vrátane vykurovacích zariadení pri preukázanom havarijnom stave), bezbariérové prostredie, rekonštrukcie a stavebné úpravy vymedzených zariadení, kúpu osobného a špeciálneho motorového vozidla, rekreačnú činnosť detí v domove sociálnych služieb alebo špecializovanom zariadení a kúpu, výstavbu alebo úpravy rodinného domu či bytu centra pre deti a rodiny pre profesionálnu náhradnú rodinu alebo samostatne usporiadanú skupinu.
+**Zmena v znení účinnom od 1. 1. 2027:** V porovnaní so znením účinným od 1. 1. 2026 bol okruh zamestnancov, na ktorých osobné náklady možno dotáciu použiť, rozšírený o zamestnanca, ktorý priamo vykonáva **rozvoj rodičovských zručností ako samostatnú odbornú činnosť** (odsek 1 písm. a) a b)). Poznámka [5a] odkazuje na § 23c zákona č. 448/2008 Z. z. v znení zákona č. 406/2025 Z. z. Ostatné odseky § 3 zostali bez vecnej zmeny.
 
-**Odseky 2 a 3** určujú žiadateľov. Na všetky výdavky podľa odseku 1 môže žiadať neverejný poskytovateľ sociálnej služby a akreditovaná osoba vykonávajúca opatrenia sociálnoprávnej ochrany detí a sociálnej kurately. Obec, združenie obcí a vyšší územný celok môžu žiadať len o výdavky podľa písm. e) až i), teda nie o osobné náklady ani o výdavky podľa písm. j) a k); obec a vyšší územný celok žiadajú aj za nimi zriadené alebo založené právnické osoby. **Odsek 4** dopĺňa pri sociálnych službách podmienku zápisu do registra poskytovateľov, ktorá sa pri žiadosti „za“ právnickú osobu posudzuje u tejto právnickej osoby.
+**Odsek 1** taxatívne vymedzuje oprávnené výdavky. Písmená a) až d) pokrývajú osobné náklady: mzdu alebo plat a odmenu z dohôd o prácach vykonávaných mimo pracovného pomeru zamestnanca, ktorý **priamo** vykonáva špecializované sociálne poradenstvo, sociálnu rehabilitáciu alebo rozvoj rodičovských zručností – každú z týchto činností ako samostatnú odbornú činnosť –, poskytuje pomoc pri osobnej starostlivosti o dieťa a podporu zosúlaďovania rodinného a pracovného života alebo priamo vykonáva opatrenia sociálnoprávnej ochrany detí a sociálnej kurately, a k nim odvody platené zamestnávateľom. Podmienka „samostatnej odbornej činnosti“ znamená, že dotáciu nemožno použiť na zamestnanca, ktorý rozvoj rodičovských zručností vykonáva len ako súčasť inej sociálnej služby. Vylúčené sú mzdy a odmeny zamestnancov zariadenia sociálnoprávnej ochrany detí a sociálnej kurately. Písmená e) až k) upravujú kapitálové a vecné výdavky: materiálno-technické vybavenie (vrátane vykurovacích zariadení pri preukázanom havarijnom stave), bezbariérové prostredie, rekonštrukcie a stavebné úpravy vymedzených zariadení, kúpu osobného a špeciálneho motorového vozidla, rekreačnú činnosť detí v domove sociálnych služieb alebo špecializovanom zariadení a kúpu, výstavbu alebo úpravy rodinného domu či bytu centra pre deti a rodiny pre profesionálnu náhradnú rodinu alebo samostatne usporiadanú skupinu.
+
+**Odseky 2 a 3** určujú žiadateľov. Na všetky výdavky podľa odseku 1 môže žiadať neverejný poskytovateľ sociálnej služby a akreditovaná osoba vykonávajúca opatrenia sociálnoprávnej ochrany detí a sociálnej kurately. Obec, združenie obcí a vyšší územný celok môžu žiadať len o výdavky podľa písm. e) až i), teda nie o osobné náklady (ani na zamestnancov vykonávajúcich rozvoj rodičovských zručností) ani o výdavky podľa písm. j) a k); obec a vyšší územný celok žiadajú aj za nimi zriadené alebo založené právnické osoby. **Odsek 4** dopĺňa pri sociálnych službách podmienku zápisu do registra poskytovateľov, ktorá sa pri žiadosti „za“ právnickú osobu posudzuje u tejto právnickej osoby.
 
 **Odsek 5** pri bezbariérovom prostredí, stavebných úpravách a výdavkoch podľa písm. k) vyžaduje vlastnícke právo alebo nájom či výpožičku a záväzok toto právo nezmeniť **najmenej päť rokov** od podania žiadosti; súvisí s prílohami podľa § 10 ods. 3 písm. c) až e). **Odsek 6** vylučuje žiadateľov, ktorí činnosť vykonávajú na účel dosiahnutia zisku (porovnaj všeobecné pravidlo v § 14 ods. 2). **Odsek 7** zavádza spolufinancovanie najmenej **10 %** celkového rozpočtu a zákaz duplicitného financovania; preukazuje sa dokladom podľa § 10 ods. 3 písm. g).
 
-**Odseky 8 až 12** obsahujú riadiace a limitačné pravidlá: ministerstvo môže zverejniť prioritné oblasti do 30. septembra na nasledujúci rok; stavebné výdavky podľa písm. g) a k) sú prípustné len pri celkovom rozpočte najviac **130 000 eur**; na to isté zariadenie možno v roku poskytnúť dotáciu len raz (pri viacerých žiadostiach rozhoduje prvá doručená, v spornom prípade voľba žiadateľa na výzvu ministerstva); osobné náklady sú obmedzené na **70 %** priemernej mesačnej mzdy v hospodárstve za prvý až tretí štvrťrok predchádzajúceho roka na mesiac a zamestnanca; dotácia na jednu žiadosť nesmie presiahnuť **50 000 eur**. Limit podľa odseku 11 preberajú aj § 5 ods. 3, § 6 ods. 4, § 7 ods. 4, § 8 ods. 4, § 9a ods. 4 a § 9b ods. 4.
+**Odseky 8 až 12** obsahujú riadiace a limitačné pravidlá: ministerstvo môže zverejniť prioritné oblasti do 30. septembra na nasledujúci rok; stavebné výdavky podľa písm. g) a k) sú prípustné len pri celkovom rozpočte najviac **130 000 eur**; na to isté zariadenie možno v roku poskytnúť dotáciu len raz (pri viacerých žiadostiach rozhoduje prvá doručená, v spornom prípade voľba žiadateľa na výzvu ministerstva); osobné náklady sú obmedzené na **70 %** priemernej mesačnej mzdy v hospodárstve za prvý až tretí štvrťrok predchádzajúceho roka na mesiac a zamestnanca, a to aj pri zamestnancovi vykonávajúcom rozvoj rodičovských zručností; dotácia na jednu žiadosť nesmie presiahnuť **50 000 eur**. Limit podľa odseku 11 preberajú aj § 5 ods. 3, § 6 ods. 4, § 7 ods. 4, § 8 ods. 4, § 9a ods. 4 a § 9b ods. 4.
 
-Príklad: Nezisková organizácia prevádzkujúca krízové stredisko žiada o dotáciu na mzdu sociálneho poradcu a na rekonštrukciu kúpeľne v hodnote 40 000 eur. Musí preukázať 10 % vlastných zdrojov, pri prenajatej budove nájomnú zmluvu najmenej na päť rokov a súhlas vlastníka so stavebnými úpravami; celková požadovaná suma nesmie prekročiť 50 000 eur a mzdová časť sa posudzuje cez limit podľa odseku 11.
+Príklad: Nezisková organizácia prevádzkujúca krízové stredisko a poskytujúca ako samostatnú odbornú činnosť aj rozvoj rodičovských zručností žiada o dotáciu na mzdu sociálneho poradcu, na mzdu zamestnankyne, ktorá vedie programy rozvoja rodičovských zručností, a na rekonštrukciu kúpeľne v hodnote 40 000 eur. Musí preukázať 10 % vlastných zdrojov, pri prenajatej budove nájomnú zmluvu najmenej na päť rokov a súhlas vlastníka so stavebnými úpravami; celková požadovaná suma nesmie prekročiť 50 000 eur a mzdová časť sa pri každom zamestnancovi posudzuje cez limit podľa odseku 11.
 
 ### § 4 — Dotácia na podporu výchovy k plneniu školských povinností dieťaťa a dotácia na podporu výchovy k stravovacím návykom dieťaťa
 
@@ -208,15 +212,15 @@ Príklad: Nezisková organizácia prevádzkujúca krízové stredisko žiada o d
 >
 > b) dieťa, ktoré navštevuje posledný ročník materskej školy alebo základnú školu a žije v domácnosti, ktorej sa poskytuje pomoc v hmotnej núdzi alebo ktorej priemerný mesačný príjem za posledných šesť mesiacov predchádzajúcich dňu podania žiadosti o poskytnutie dotácie (ďalej len „príjem“) je najviac vo výške životného minima.[32]
 >
-> (2) Školské potreby podľa tohto zákona sú najmä zošity, písacie potreby, učebnice, nevyhnutné individuálne pomôcky.
+> (2) Školské potreby podľa tohto zákona sú pomôcky, ktoré priamo súvisia s prípravou na vzdelávanie a vzdelávaním v materskej škole alebo s prípravou na vyučovanie a vyučovaním v základnej škole a nevyhnutné individuálne pomôcky.
 >
-> (3) Dotáciu na podporu výchovy k stravovacím návykom dieťaťa možno poskytnúť na zabezpečenie obeda a iného jedla (ďalej len „strava“) v materskej škole,[33] základnej škole[33a] a v strednej škole[34] na dieťa, ktoré navštevuje
+> (3) Dotáciu na podporu výchovy k stravovacím návykom dieťaťa možno poskytnúť na zabezpečenie obeda a iného jedla (ďalej len „strava“) v materskej škole,[33] základnej škole[33a] a strednej škole[34] na dieťa, ktoré navštevuje
 >
-> a) posledný ročník materskej školy, základnú školu, prvý ročník až štvrtý ročník osemročného vzdelávacieho programu v strednej škole alebo prvý ročník päťročného vzdelávacieho programu v strednej škole po prijatí na vzdelávanie v strednej škole z ôsmeho ročníka základnej školy, ak rodič dieťaťa alebo fyzická osoba, ktorej je dieťa zverené do starostlivosti rozhodnutím súdu, písomne požiada žiadateľa podľa odseku 4 prostredníctvom zariadenia školského stravovania, aby podal žiadosť o poskytnutie dotácie na podporu výchovy k stravovacím návykom dieťaťa na toto dieťa,
+> a) povinné predprimárne vzdelávanie v materskej škole, základnú školu, prvý ročník až štvrtý ročník osemročného vzdelávacieho programu v strednej škole alebo prvý ročník päťročného vzdelávacieho programu v strednej škole po prijatí na vzdelávanie v strednej škole z ôsmeho ročníka základnej školy, ak rodič dieťaťa alebo fyzická osoba, ktorej je dieťa zverené do starostlivosti rozhodnutím súdu, písomne požiada žiadateľa podľa odseku 4 prostredníctvom zariadenia školského stravovania, aby podal žiadosť o poskytnutie dotácie na podporu výchovy k stravovacím návykom dieťaťa na toto dieťa,
 >
-> b) materskú školu, okrem dieťaťa navštevujúceho posledný ročník materskej školy, a žije v domácnosti, ktorej sa poskytuje pomoc v hmotnej núdzi alebo ktorej príjem je najviac vo výške životného minima,
+> b) materskú školu, okrem dieťaťa plniaceho povinné predprimárne vzdelávanie v materskej škole, a žije v domácnosti, ktorej sa poskytuje pomoc v hmotnej núdzi alebo ktorej príjem je najviac vo výške životného minima,
 >
-> c) materskú školu, ak v materskej škole, okrem dieťaťa navštevujúceho posledný ročník materskej školy, je najmenej 50 % detí z domácností, ktorým sa poskytuje pomoc v hmotnej núdzi.
+> c) materskú školu, ak v materskej škole, okrem dieťaťa plniaceho povinné predprimárne vzdelávanie v materskej škole, je najmenej 50 % detí z domácností, ktorým sa poskytuje pomoc v hmotnej núdzi.
 >
 > (4) Dotáciu na podporu výchovy k stravovacím návykom dieťaťa a dotáciu na podporu výchovy k plneniu školských povinností dieťaťa možno poskytnúť žiadateľovi, ktorým je
 >
@@ -232,11 +236,11 @@ Príklad: Nezisková organizácia prevádzkujúca krízové stredisko žiada o d
 >
 > (6) Dotácia na podporu výchovy k stravovacím návykom dieťaťa sa poskytuje v sume
 >
-> a) 1,40 eura za každý deň, v ktorom sa dieťa zúčastnilo výchovno-vzdelávacej činnosti v materskej škole a odobralo stravu; za výchovno-vzdelávaciu činnosť v poslednom ročníku materskej školy sa považuje aj individuálne vzdelávanie, ktoré sa uskutočňuje bez pravidelnej účasti na predprimárnom vzdelávaní v materskej škole,[34aaa]
+> a) 1,40 eura za každý deň, v ktorom sa dieťa zúčastnilo výchovno-vzdelávacej činnosti v materskej škole a odobralo stravu; za výchovno-vzdelávaciu činnosť dieťaťa plniaceho povinné predprimárne vzdelávanie sa považuje aj individuálne vzdelávanie, ktoré sa uskutočňuje bez pravidelnej účasti na povinnom predprimárnom vzdelávaní v materskej škole,[34aaa]
 >
 > b) 2,10 eura za každý deň, v ktorom sa dieťa zúčastnilo vyučovania v základnej škole na prvom stupni a odobralo stravu; za vyučovanie v základnej škole sa považuje aj individuálne vzdelávanie, ktoré sa uskutočňuje bez pravidelnej účasti na vzdelávaní v základnej škole,[34aa] alebo
 >
-> c) 2,30 eura za každý deň, v ktorom sa dieťa zúčastnilo vyučovania v základnej škole na druhom stupni, vyučovania v prvom ročníku až štvrtom ročníku osemročného vzdelávacieho programu v strednej škole alebo vyučovania v prvom ročníku päťročného vzdelávacieho programu v strednej škole po prijatí na vzdelávanie v strednej škole z ôsmeho ročníka základnej školy a odobralo stravu; časť vety za bodkočiarkou v písmene b) sa vzťahuje rovnako.
+> c) 2,30 eura za každý deň, v ktorom sa dieťa zúčastnilo vyučovania v základnej škole na druhom stupni, vyučovania v prvom ročníku až štvrtom ročníku osemročného vzdelávacieho programu v strednej škole alebo vyučovania v prvom ročníku päťročného vzdelávacieho programu v strednej škole po prijatí na vzdelávanie v strednej škole z ôsmeho ročníka základnej školy a odobralo stravu; za vyučovanie v základnej škole alebo v strednej škole sa považuje aj individuálne vzdelávanie, ktoré sa uskutočňuje bez pravidelnej účasti na vzdelávaní v základnej škole alebo v strednej škole.[34aa]
 >
 > (7) Dotácia na podporu výchovy k stravovacím návykom dieťaťa sa poskytuje preddavkovo do 25. januára na obdobie od 1. januára do 31. augusta a do 25. augusta na obdobie od 1. septembra do 31. decembra, ak bola žiadosť o poskytnutie dotácie podaná do 10. januára príslušného rozpočtového roka. Ak bola dotácia na podporu výchovy k stravovacím návykom dieťaťa poskytnutá podľa odseku 3 písm. b) a žiadateľ oznámi zmenu podľa odseku 10 písm. a), na základe ktorej má byť dotácia na podporu výchovy k stravovacím návykom dieťaťa poskytnutá podľa odseku 3 písm. c), doplatok dotácie sa poskytne do 25. dňa kalendárneho mesiaca nasledujúceho po mesiaci, v ktorom bola zmena oznámená, na obdobie odo dňa zmeny do 31. augusta alebo do 31. decembra, ak zmena nastala po 31. auguste. Ak žiadosť o poskytnutie dotácie nebola podaná podľa prvej vety a bola podaná
 >
@@ -250,17 +254,21 @@ Príklad: Nezisková organizácia prevádzkujúca krízové stredisko žiada o d
 >
 > b) neuvedené v zozname detí podľa § 10 ods. 4 písm. b), ak žiadateľ takéto dieťa nahlási úradu práce, sociálnych vecí a rodiny (ďalej len „úrad“) podľa odseku 10 písm. a).
 >
-> (9) Dotáciu na podporu výchovy k stravovacím návykom dieťaťa možno poskytnúť na dieťa počas školského polroka, a to aj vtedy, ak sa počas tohto školského polroka zníži počet detí z domácností, ktorým sa poskytuje pomoc v hmotnej núdzi, pod 50 % celkového počtu detí v materskej škole alebo sa zmenia príjmové pomery domácnosti uvedené v odseku 3 písm. b).
+> (9) Dotáciu na podporu výchovy k stravovacím návykom dieťaťa možno poskytnúť na dieťa počas školského polroka, a to aj vtedy, ak sa počas tohto školského polroka zníži počet detí z domácností, ktorým sa poskytuje pomoc v hmotnej núdzi, pod 50 % počtu detí v materskej škole, okrem dieťaťa plniaceho povinné predprimárne vzdelávanie v materskej škole, alebo sa zmenia príjmové pomery domácnosti uvedené v odseku 3 písm. b).
 >
 > (10) Žiadateľ je povinný úradu
 >
-> a) oznámiť zmeny v skutočnostiach rozhodujúcich pre výpočet sumy dotácie na podporu výchovy k stravovacím návykom dieťaťa do konca kalendárneho mesiaca, v ktorom zmena nastala,
+> a) oznámiť zmeny v skutočnostiach rozhodujúcich pre výpočet sumy dotácie na podporu výchovy k stravovacím návykom dieťaťa do 10. dňa kalendárneho mesiaca nasledujúceho po kalendárnom mesiaci, v ktorom zmena nastala,
 >
-> b) doručiť do 10. augusta príslušného rozpočtového roka aktualizovaný zoznam detí podľa § 10 ods. 4 písm. b), na ktoré žiada poskytnutie dotácie na podporu výchovy k stravovacím návykom dieťaťa, na obdobie od 1. septembra do 31. decembra príslušného rozpočtového roka.
+> b) doručiť do 10. augusta príslušného rozpočtového roka aktualizovaný zoznam detí podľa § 10 ods. 4 písm. b), na ktoré žiada poskytnutie dotácie na podporu výchovy k stravovacím návykom dieťaťa, na obdobie od 1. septembra do 31. decembra príslušného rozpočtového roka,
+>
+> c) oznámiť do 15. júla príslušného rozpočtového roka počet detí, ktoré odobrali stravu, za obdobie do 30. júna príslušného rozpočtového roka.
 >
 > (11) Ak dieťa neodobralo stravu z dôvodu, že zriaďovateľ nezabezpečil diétne jedlo podľa osobitného predpisu[34b] dieťaťu, u ktorého podľa posúdenia ošetrujúceho lekára zdravotný stav vyžaduje osobitné stravovanie, poskytnutú dotáciu na podporu výchovy k stravovacím návykom dieťaťa zriaďovateľ vyplatí rodičovi dieťaťa alebo fyzickej osobe, ktorej je dieťa zverené do starostlivosti rozhodnutím súdu.
 >
-> (12) Dotácia na podporu výchovy k plneniu školských povinností dieťaťa sa poskytuje v príslušnom rozpočtovom roku najviac v sume 33,20 eura na dieťa.
+> (12) Ak sú náklady zariadenia školského stravovania na nákup potravín na prípravu stravy nižšie ako suma poskytnutej dotácie, žiadateľ použije tento rozdiel na úhradu režijných nákladov a o tento rozdiel zníži príspevok rodiča dieťaťa alebo fyzickej osoby, ktorej je dieťa zverené do starostlivosti rozhodnutím súdu, na úhradu režijných nákladov, ak je určený.
+>
+> (13) Dotácia na podporu výchovy k plneniu školských povinností dieťaťa sa poskytuje v príslušnom rozpočtovom roku najviac v sume 50 eur na dieťa.
 
 *Poznámka pod čiarou:* [31] Zákon č. 417/2013 Z. z. o pomoci v hmotnej núdzi a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
 
@@ -270,7 +278,7 @@ Príklad: Nezisková organizácia prevádzkujúca krízové stredisko žiada o d
 
 *Poznámka pod čiarou:* [33a] § 27 ods. 2 písm. b) a § 95 ods. 1 písm. b) zákona č. 245/2008 Z. z.
 
-*Poznámka pod čiarou:* [34] § 32 písm. a) a e) a § 95 ods. 1 písm. c) zákona č. 245/2008 Z. z. v znení neskorších predpisov.
+*Poznámka pod čiarou:* [34] § 32 a § 95 ods. 1 písm. c) zákona č. 245/2008 Z. z. v znení neskorších predpisov.
 
 *Poznámka pod čiarou:* [34a] § 10 zákona č. 596/2003 Z. z. o štátnej správe v školstve a školskej samospráve a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
 
@@ -282,17 +290,21 @@ Príklad: Nezisková organizácia prevádzkujúca krízové stredisko žiada o d
 
 Ustanovenie § 4 upravuje dve **sociálno-edukačné dotácie** zamerané na deti, ktoré sú poskytované nie individuálne rodičom, ale zriaďovateľom škôl (prípadne iným žiadateľom podľa odseku 4), a ktorých výška je určená normatívne.
 
-**Dotácia na podporu výchovy k plneniu školských povinností** (odseky 1, 2, 5 a 12) slúži na úhradu školských potrieb, ktoré odsek 2 demonštratívne vymenúva (zošity, písacie potreby, učebnice, nevyhnutné individuálne pomôcky). Poskytuje sa na deti posledného ročníka materskej školy alebo žiakov základnej školy buď **plošne** – ak v poslednom ročníku materskej školy alebo v základnej škole je najmenej 50 % detí z domácností, ktorým sa poskytuje pomoc v hmotnej núdzi – alebo **individuálne** na dieťa z domácnosti v hmotnej núdzi alebo s príjmom najviac vo výške životného minima. Pojem „príjem“ je legislatívnou skratkou pre priemerný mesačný príjem za posledných šesť mesiacov pred podaním žiadosti; jeho posúdenie patrí úradu v konaní podľa § 12 ods. 6. Dotácia sa vypláca v dvoch častiach (do 25. februára a do 25. septembra) a jej ročný strop je **33,20 eura** na dieťa.
+**Zmeny v znení účinnom od 1. 1. 2027:** V porovnaní so znením účinným od 1. 1. 2026 sa zvýšil ročný strop dotácie na školské potreby z 33,20 eura na **50 eur** na dieťa (teraz odsek 13) a nanovo bol vymedzený pojem školských potrieb (odsek 2). Pri stravnej dotácii sa skupina detí materskej školy namiesto „posledného ročníka“ vymedzuje deťmi **plniacimi povinné predprimárne vzdelávanie** (odseky 3, 6 a 9), predĺžila sa lehota na oznamovanie zmien, pribudla povinnosť oznámiť do 15. júla počet stravníkov a nový odsek 12 upravuje použitie rozdielu medzi dotáciou a nákladmi na potraviny. Lehota na podanie žiadosti o dotáciu na školské potreby sa predĺžila do 10. februára (§ 11 ods. 2).
 
-**Dotácia na podporu výchovy k stravovacím návykom** (odseky 3 a 6 až 11) sa poskytuje na obed alebo iné jedlo („strava“). Odsek 3 rozlišuje tri skupiny: a) deti posledného ročníka materskej školy, žiaci základnej školy a žiaci prvých ročníkov viacročných gymnaziálnych programov, pri ktorých je podmienkou **písomná žiadosť rodiča** (alebo osoby, ktorej je dieťa zverené rozhodnutím súdu) podaná žiadateľovi prostredníctvom zariadenia školského stravovania; b) ostatné deti materskej školy z domácností v hmotnej núdzi alebo s príjmom do životného minima; c) ostatné deti materskej školy, ak je v nej najmenej 50 % detí z domácností v hmotnej núdzi. Suma za deň, v ktorom sa dieťa zúčastnilo výchovno-vzdelávacej činnosti alebo vyučovania **a** odobralo stravu, je 1,40 eura (materská škola), 2,10 eura (prvý stupeň základnej školy) a 2,30 eura (druhý stupeň a zodpovedajúce ročníky strednej školy); za účasť sa považuje aj individuálne vzdelávanie bez pravidelnej účasti.
+**Dotácia na podporu výchovy k plneniu školských povinností** (odseky 1, 2, 5 a 13) slúži na úhradu školských potrieb. Odsek 2 ich už nevymedzuje príkladmým výpočtom (zošity, písacie potreby, učebnice), ale všeobecne ako **pomôcky, ktoré priamo súvisia s prípravou na vzdelávanie a vzdelávaním v materskej škole alebo s prípravou na vyučovanie a vyučovaním v základnej škole**, a nevyhnutné individuálne pomôcky. Rozhodujúca je teda priama súvislosť s výchovno-vzdelávacím procesom, nie druh predmetu. Dotácia sa poskytuje na deti posledného ročníka materskej školy alebo žiakov základnej školy buď **plošne** – ak v poslednom ročníku materskej školy alebo v základnej škole je najmenej 50 % detí z domácností, ktorým sa poskytuje pomoc v hmotnej núdzi – alebo **individuálne** na dieťa z domácnosti v hmotnej núdzi alebo s príjmom najviac vo výške životného minima. Pri tejto dotácii odsek 1 naďalej používa pojem „posledný ročník“ materskej školy. Pojem „príjem“ je legislatívnou skratkou pre priemerný mesačný príjem za posledných šesť mesiacov pred podaním žiadosti; jeho posúdenie patrí úradu v konaní podľa § 12 ods. 6. Dotácia sa vypláca v dvoch častiach (do 25. februára a do 25. septembra) a jej ročný strop je **50 eur** na dieťa.
+
+**Dotácia na podporu výchovy k stravovacím návykom** (odseky 3 a 6 až 12) sa poskytuje na obed alebo iné jedlo („strava“). Odsek 3 rozlišuje tri skupiny: a) deti plniace povinné predprimárne vzdelávanie v materskej škole, žiaci základnej školy a žiaci prvých ročníkov viacročných gymnaziálnych programov, pri ktorých je podmienkou **písomná žiadosť rodiča** (alebo osoby, ktorej je dieťa zverené rozhodnutím súdu) podaná žiadateľovi prostredníctvom zariadenia školského stravovania; b) ostatné deti materskej školy z domácností v hmotnej núdzi alebo s príjmom do životného minima; c) ostatné deti materskej školy, ak je v nej – bez započítania detí plniacich povinné predprimárne vzdelávanie – najmenej 50 % detí z domácností v hmotnej núdzi. Suma za deň, v ktorom sa dieťa zúčastnilo výchovno-vzdelávacej činnosti alebo vyučovania **a** odobralo stravu, je 1,40 eura (materská škola), 2,10 eura (prvý stupeň základnej školy) a 2,30 eura (druhý stupeň a zodpovedajúce ročníky strednej školy). Za účasť sa považuje aj individuálne vzdelávanie bez pravidelnej účasti; odsek 6 to teraz výslovne uvádza pri povinnom predprimárnom vzdelávaní (poznámka [34aaa]), pri základnej škole aj pri strednej škole (poznámka [34aa]).
 
 **Odsek 4** určuje žiadateľov: zriaďovateľa školy (okrem regionálneho úradu školskej správy), pri školách zriadených regionálnym úradom školskej správy obec podľa sídla školy alebo občianske združenie rodičov a priateľov školy a v odôvodnených prípadoch samotnú školu na základe písomnej dohody (príloha podľa § 10 ods. 4 písm. c)).
 
-**Odseky 7 až 10** upravujú preddavkový mechanizmus stravnej dotácie: pri žiadosti podanej do 10. januára sa preddavok poskytuje do 25. januára na január až august a do 25. augusta na september až december; pri neskoršej žiadosti závisí začiatok obdobia od toho, či bola podaná do 10. dňa mesiaca. Dotácia sa poskytuje na deti zo zoznamu podľa § 10 ods. 4 písm. b) a na deti dodatočne nahlásené. Žiadateľ musí zmeny oznámiť do konca mesiaca, v ktorom nastali, a do 10. augusta doručiť aktualizovaný zoznam. Odsek 9 zabezpečuje **stabilitu počas školského polroka**: pokles podielu detí v hmotnej núdzi pod 50 % alebo zmena príjmových pomerov neznamená okamžitú stratu dotácie. Zúčtovanie upravuje § 14 ods. 4.
+**Odseky 7 až 10** upravujú preddavkový mechanizmus stravnej dotácie: pri žiadosti podanej do 10. januára sa preddavok poskytuje do 25. januára na január až august a do 25. augusta na september až december; pri neskoršej žiadosti závisí začiatok obdobia od toho, či bola podaná do 10. dňa mesiaca. Dotácia sa poskytuje na deti zo zoznamu podľa § 10 ods. 4 písm. b) a na deti dodatočne nahlásené. Žiadateľ musí zmeny rozhodujúce pre výpočet sumy oznámiť úradu **do 10. dňa kalendárneho mesiaca nasledujúceho** po mesiaci, v ktorom nastali (predtým do konca mesiaca zmeny), do 10. augusta doručiť aktualizovaný zoznam detí na obdobie september až december a novo **do 15. júla oznámiť počet detí, ktoré odobrali stravu**, za obdobie do 30. júna. Odsek 9 zabezpečuje **stabilitu počas školského polroka**: pokles podielu detí v hmotnej núdzi pod 50 % (počítaného bez detí plniacich povinné predprimárne vzdelávanie) alebo zmena príjmových pomerov neznamená okamžitú stratu dotácie. Zúčtovanie upravuje § 14 ods. 4.
 
 **Odsek 11** chráni dieťa, ktorého zdravotný stav podľa ošetrujúceho lekára vyžaduje diétne stravovanie: ak zriaďovateľ diétne jedlo nezabezpečil a dieťa preto stravu neodobralo, zriaďovateľ poskytnutú dotáciu vyplatí rodičovi alebo osobe, ktorej je dieťa zverené.
 
-Príklad: Žiak druhého stupňa základnej školy sa v mesiaci zúčastnil vyučovania 20 dní a obed odobral v 18 z nich. Dotácia za tento mesiac sa určí na 18 dní po 2,30 eura, t. j. 41,40 eura; dni bez odobratej stravy sa nezapočítavajú.
+**Odsek 12** rieši situáciu, keď sú náklady zariadenia školského stravovania na nákup potravín nižšie ako poskytnutá dotácia. Rozdiel žiadateľ použije na úhradu režijných nákladov a o tento rozdiel zníži príspevok rodiča (alebo osoby, ktorej je dieťa zverené rozhodnutím súdu) na režijné náklady, ak je takýto príspevok určený. Prebytok dotácie tak nemá zostať žiadateľovi, ale má sa premietnuť do nižšej platby rodiča.
+
+Príklad: Žiak druhého stupňa základnej školy sa v mesiaci zúčastnil vyučovania 20 dní a obed odobral v 18 z nich. Dotácia za tento mesiac sa určí na 18 dní po 2,30 eura, t. j. 41,40 eura; dni bez odobratej stravy sa nezapočítavajú. Ak náklady na potraviny na jeden obed predstavujú 2,10 eura, rozdiel 0,20 eura za obed (spolu 3,60 eura) použije žiadateľ na režijné náklady a o túto sumu zníži príspevok rodiča na režijné náklady, ak je určený.
 
 ### § 5 — Dotácia na zabezpečenie výkonu osobitného príjemcu
 
@@ -306,23 +318,27 @@ Príklad: Žiak druhého stupňa základnej školy sa v mesiaci zúčastnil vyu�
 >
 > c) materiálové výdavky bezprostredne súvisiace s výkonom osobitného príjemcu.
 >
-> (2) Dotáciu na zabezpečenie výkonu osobitného príjemcu možno poskytnúť žiadateľovi, ktorým je obec, ktorá je osobitným príjemcom
+> (2) Dotáciu na zabezpečenie výkonu osobitného príjemcu možno poskytnúť žiadateľovi, ktorý je osobitným príjemcom
 >
-> a) pomoci v hmotnej núdzi, alebo
+> a) pomoci v hmotnej núdzi,
 >
-> b) štátnej sociálnej dávky podľa osobitného predpisu.[36]
+> b) štátnej sociálnej dávky podľa osobitného predpisu[36] alebo
+>
+> c) príspevku na pomoc pri odkázanosti na pomoc inej fyzickej osoby.[36a]
 >
 > (3) Na najvyššiu výšku úhrady výdavkov uvedených v odseku 1 písm. a) a b) platí § 3 ods. 11 rovnako.
 >
-> (4) Dotáciu na zabezpečenie výkonu osobitného príjemcu možno poskytnúť obci uvedenej v odseku 2 na každého člena domácnosti, ktorej sa poskytuje pomoc v hmotnej núdzi, alebo na poberateľa štátnej sociálnej dávky, ak sa viac ako polovica pomoci v hmotnej núdzi alebo polovica štátnej sociálnej dávky poskytujú
+> (4) Dotáciu na zabezpečenie výkonu osobitného príjemcu možno poskytnúť na každého člena domácnosti, ktorej sa poskytuje pomoc v hmotnej núdzi, a na poberateľa štátnej sociálnej dávky alebo príspevku na pomoc pri odkázanosti na pomoc inej fyzickej osoby, a to v sume najviac
 >
-> a) vo vecnej forme, najviac v sume 3 eurá na mesiac,
+> a) 5 eur na mesiac, ak sa pomoc v hmotnej núdzi, štátna sociálna dávka alebo príspevok na pomoc pri odkázanosti na pomoc inej fyzickej osoby poskytujú výlučne vo vecnej forme,
 >
-> b) v peňažnej forme, najviac v sume 1 euro na mesiac.
+> b) 3 eurá na mesiac, ak sa viac ako polovica pomoci v hmotnej núdzi, štátnej sociálnej dávky alebo príspevku na pomoc pri odkázanosti na pomoc inej fyzickej osoby poskytujú vo vecnej forme,
 >
-> (5) Dotácia na zabezpečenie výkonu osobitného príjemcu sa poskytuje žiadateľovi mesačne do 25. dňa kalendárneho mesiaca na každého člena domácnosti, ktorej sa poskytuje pomoc v hmotnej núdzi, alebo na poberateľa štátnej sociálnej dávky.
+> c) 1 euro na mesiac, ak sa najmenej polovica pomoci v hmotnej núdzi, štátnej sociálnej dávky alebo príspevku na pomoc pri odkázanosti na pomoc inej fyzickej osoby poskytujú v peňažnej forme.
+>
+> (5) Dotácia na zabezpečenie výkonu osobitného príjemcu sa poskytuje žiadateľovi mesačne do 25. dňa kalendárneho mesiaca.
 
-*Poznámka pod čiarou:* [35] Zákon č. 235/1998 Z. z. o príspevku pri narodení dieťaťa, o príspevku rodičom, ktorým sa súčasne narodili tri deti alebo viac detí alebo ktorým sa v priebehu dvoch rokov opakovane narodili dvojčatá a ktorým sa menia ďalšie zákony v znení neskorších predpisov. Zákon č. 600/2003 Z. z. o prídavku na dieťa a o zmene a doplnení zákona č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov. Zákon č. 571/2009 Z. z. o rodičovskom príspevku a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. Zákon č. 417/2013 Z. z. v znení neskorších predpisov.
+*Poznámka pod čiarou:* [35] Zákon č. 235/1998 Z. z. o príspevku pri narodení dieťaťa, o príspevku rodičom, ktorým sa súčasne narodili tri deti alebo viac detí alebo ktorým sa v priebehu dvoch rokov opakovane narodili dvojčatá a ktorým sa menia ďalšie zákony v znení neskorších predpisov. Zákon č. 600/2003 Z. z. o prídavku na dieťa a o zmene a doplnení zákona č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov. Zákon č. 571/2009 Z. z. o rodičovskom príspevku a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. Zákon č. 417/2013 Z. z. v znení neskorších predpisov. Zákon č. 406/2025 Z. z. o príspevku na pomoc pri odkázanosti na pomoc inej fyzickej osoby a o zmene a doplnení niektorých zákonov.
 
 *Poznámka pod čiarou:* [8] Zákon č. 461/2003 Z. z. o sociálnom poistení v znení neskorších predpisov.
 
@@ -332,17 +348,21 @@ Príklad: Žiak druhého stupňa základnej školy sa v mesiaci zúčastnil vyu�
 
 *Poznámka pod čiarou:* [36] Zákon č. 235/1998 Z. z. v znení neskorších predpisov. Zákon č. 600/2003 Z. z. znení neskorších predpisov. Zákon č. 571/2009 Z. z. v znení neskorších predpisov.
 
-Ustanovenie § 5 upravuje dotáciu, ktorá kompenzuje obci náklady na plnenie funkcie **osobitného príjemcu**. Osobitný príjemca preberá dávku za oprávnenú osobu a používa ju v jej prospech; zákon odkazuje na právne predpisy o príspevku pri narodení dieťaťa, o prídavku na dieťa, o rodičovskom príspevku a o pomoci v hmotnej núdzi (poznámka [35]). Keďže výkon tejto funkcie vyžaduje personálne aj materiálne zabezpečenie, štát ho obciam čiastočne refinancuje.
+*Poznámka pod čiarou:* [36a] Zákon č. 406/2025 Z. z.
+
+Ustanovenie § 5 upravuje dotáciu, ktorá kompenzuje náklady na plnenie funkcie **osobitného príjemcu**. Osobitný príjemca preberá dávku za oprávnenú osobu a používa ju v jej prospech; zákon odkazuje na právne predpisy o príspevku pri narodení dieťaťa, o prídavku na dieťa, o rodičovskom príspevku, o pomoci v hmotnej núdzi a o príspevku na pomoc pri odkázanosti na pomoc inej fyzickej osoby (poznámka [35]). Keďže výkon tejto funkcie vyžaduje personálne aj materiálne zabezpečenie, štát ho čiastočne refinancuje.
+
+**Zmeny v znení účinnom od 1. 1. 2027:** V porovnaní so znením účinným od 1. 1. 2026 sa dotácia už neobmedzuje na obec, rozšírila sa na osobitného príjemcu **príspevku na pomoc pri odkázanosti na pomoc inej fyzickej osoby** podľa zákona č. 406/2025 Z. z. (poznámka [36a]) a odsek 4 zaviedol trojstupňovú sadzbu vrátane novej sumy **5 eur** pri plnení výlučne vo vecnej forme.
 
 **Odsek 1** vymedzuje oprávnené výdavky: mzdu alebo plat zamestnanca podieľajúceho sa na výkone osobitného príjemcu vrátane odvodov platených zamestnávateľom, odmenu z dohody o vykonaní práce alebo dohody o pracovnej činnosti a materiálové výdavky **bezprostredne** súvisiace s výkonom osobitného príjemcu. Na osobné náklady sa podľa **odseku 3** uplatní rovnaký strop ako v § 3 ods. 11 (70 % priemernej mesačnej mzdy na mesiac a zamestnanca).
 
-**Odsek 2** obmedzuje okruh žiadateľov výlučne na **obec**, ktorá je osobitným príjemcom pomoci v hmotnej núdzi alebo štátnej sociálnej dávky. Iné subjekty, ktoré by funkciu osobitného príjemcu vykonávali, dotáciu podľa tohto ustanovenia nezískajú.
+**Odsek 2** vymedzuje žiadateľa funkčne: je ním ten, **kto je osobitným príjemcom** pomoci v hmotnej núdzi, štátnej sociálnej dávky podľa predpisov uvedených v poznámke [36] alebo príspevku na pomoc pri odkázanosti na pomoc inej fyzickej osoby. Zákon už nevyžaduje, aby išlo o obec; rozhodujúce je postavenie osobitného príjemcu určené podľa príslušného osobitného predpisu. Na tento posun však nenadviazala úprava príslušnosti: § 11 ods. 3 naďalej určuje úrad podľa toho, v ktorého územnom obvode „sa nachádza obec“. Pri žiadateľovi, ktorý nie je obcou, bude potrebné toto pravidlo vykladať primerane, spravidla podľa obvodu, v ktorom žiadateľ funkciu osobitného príjemcu vykonáva.
 
-**Odsek 4** určuje výšku dotácie normatívne podľa počtu osôb a formy plnenia. Dotácia sa poskytuje na každého člena domácnosti v hmotnej núdzi alebo na poberateľa štátnej sociálnej dávky, ak sa **viac ako polovica** pomoci alebo dávky poskytuje vo vecnej forme (najviac 3 eurá mesačne) alebo v peňažnej forme (najviac 1 euro mesačne). Rozdiel v sumách zohľadňuje vyššiu administratívnu náročnosť vecného plnenia (nákup tovaru, úhrady za oprávnenú osobu). Podľa **odseku 5** sa dotácia poskytuje mesačne do 25. dňa kalendárneho mesiaca.
+**Odsek 4** určuje výšku dotácie normatívne podľa počtu osôb a formy plnenia. Dotácia sa poskytuje na každého člena domácnosti v hmotnej núdzi a na poberateľa štátnej sociálnej dávky alebo príspevku na pomoc pri odkázanosti, a to najviac **5 eur** mesačne, ak sa plnenie poskytuje **výlučne vo vecnej forme**, najviac **3 eurá** mesačne, ak sa **viac ako polovica** poskytuje vo vecnej forme, a najviac **1 euro** mesačne, ak sa **najmenej polovica** poskytuje v peňažnej forme. Nové znenie tak odstránilo nejasnosť predchádzajúcej úpravy pri rozdelení presne na polovicu – takýto prípad patrí do písmena c). Odstupňovanie zohľadňuje vyššiu administratívnu náročnosť vecného plnenia (nákup tovaru, úhrady za oprávnenú osobu). Podľa **odseku 5** sa dotácia poskytuje mesačne do 25. dňa kalendárneho mesiaca.
 
-Procesne o dotácii rozhoduje úrad (§ 12 ods. 5), žiadosť sa podáva úradu, v ktorého obvode sa obec nachádza, do 10. dňa kalendárneho mesiaca (§ 11 ods. 3), a prílohou je doklad o splnení podmienok rozpočtových pravidiel (§ 10 ods. 5).
+Procesne o dotácii rozhoduje úrad (§ 12 ods. 5), žiadosť sa podáva úradu do 10. dňa kalendárneho mesiaca (§ 11 ods. 3) a prílohou je doklad o splnení podmienok rozpočtových pravidiel (§ 10 ods. 5).
 
-Príklad: Obec je osobitným príjemcom pomoci v hmotnej núdzi pre štvorčlennú domácnosť a väčšinu pomoci poskytuje vo forme nákupu potravín. Za mesiac jej možno poskytnúť dotáciu najviac 4 × 3 eurá, t. j. 12 eur; ak by väčšinu vyplácala v peniazoch, bolo by to najviac 4 eurá.
+Príklad: Obec je osobitným príjemcom pomoci v hmotnej núdzi pre štvorčlennú domácnosť a celú pomoc poskytuje formou nákupu potravín. Za mesiac jej možno poskytnúť dotáciu najviac 4 × 5 eur, t. j. 20 eur; ak by vo vecnej forme poskytovala len väčšinu pomoci, bolo by to najviac 12 eur, a ak by aspoň polovicu vyplácala v peniazoch, najviac 4 eurá.
 
 ### § 6 — Dotácia na podporu rekondičných aktivít
 
@@ -350,21 +370,33 @@ Príklad: Obec je osobitným príjemcom pomoci v hmotnej núdzi pre štvorčlenn
 
 > (1) Dotáciu na podporu rekondičných aktivít možno poskytnúť na podporu rekondičných aktivít zameraných na podporu
 >
-> a) samostatnosti, nezávislosti, sebestačnosti fyzickej osoby s ťažkým zdravotným postihnutím[37] vykonávaných mimo prirodzeného domáceho prostredia tejto fyzickej osoby,
+> a) obnovovania psychickej kondície a fyzickej kondície
 >
-> b) predchádzania sociálnemu vylúčeniu a na podporu obnovovania psychickej kondície a fyzickej kondície fyzickej osoby, ktorá je poberateľom starobného dôchodku, predčasného starobného dôchodku alebo výsluhového dôchodku a nevykonáva činnosť, ktorá zakladá nárok na príjem zo závislej činnosti[38] alebo na príjem z podnikania a z inej samostatnej zárobkovej činnosti.[39]
+> 1. fyzickej osoby s ťažkým zdravotným postihnutím[37] a podporu jej samostatnosti, nezávislosti a sebestačnosti vykonávaných mimo prirodzeného domáceho prostredia tejto fyzickej osoby,
+>
+> 2. fyzickej osoby žijúcej v spoločnej domácnosti s neplnoletou fyzickou osobou podľa prvého bodu vykonávaných mimo prirodzeného domáceho prostredia,
+>
+> b) predchádzania sociálnemu vylúčeniu a na podporu obnovovania psychickej kondície a fyzickej kondície fyzickej osoby, ktorá je poberateľom starobného dôchodku, predčasného starobného dôchodku, invalidného dôchodku po dovŕšení veku potrebného na nárok na starobný dôchodok (ďalej len „dôchodkový vek“) alebo výsluhového dôchodku a nevykonáva činnosť, ktorá zakladá nárok na príjem zo závislej činnosti[38] alebo na príjem z podnikania a z inej samostatnej zárobkovej činnosti.[39]
 >
 > (2) Dotáciu na podporu rekondičných aktivít podľa odseku 1 písm. a) možno poskytnúť na
 >
-> a) mzdu alebo plat zamestnanca, ktorý sa podieľa na vykonávaní rekondičných aktivít pre fyzickú osobu s ťažkým zdravotným postihnutím,
+> a) mzdu alebo plat zamestnanca, ktorý sa podieľa na vykonávaní rekondičných aktivít pre fyzickú osobu podľa odseku 1 písm. a),
 >
-> b) odmenu zamestnanca, ktorý sa podieľa na vykonávaní rekondičných aktivít pre fyzickú osobu s ťažkým zdravotným postihnutím, dohodnutú v dohode o vykonaní práce alebo v dohode o pracovnej činnosti,
+> b) odmenu zamestnanca, ktorý sa podieľa na vykonávaní rekondičných aktivít pre fyzickú osobu podľa odseku 1 písm. a), dohodnutú v dohode o vykonaní práce alebo v dohode o pracovnej činnosti,
 >
 > c) preddavok na poistné na povinné verejné zdravotné poistenie[7] platený zamestnávateľom,
 >
 > d) poistné na sociálne poistenie[8] a na príspevky na starobné dôchodkové sporenie[9] platené zamestnávateľom,
 >
-> e) cestovné náhrady podľa osobitného predpisu[40] fyzickej osobe uvedenej v odseku 1 písm. a), sprievodcovi fyzickej osoby s ťažkým zdravotným postihnutím[41] a fyzickej osobe uvedenej v písmenách a) a b),
+> e) cestovné náhrady podľa osobitného predpisu[40]
+>
+> 1. fyzickej osobe podľa odseku 1 písm. a) prvého bodu,
+>
+> 2. najviac trom fyzickým osobám podľa odseku 1 písm. a) druhého bodu,
+>
+> 3. sprievodcovi[41] fyzickej osoby podľa odseku 1 písm. a) prvého bodu a
+>
+> 4. fyzickej osobe podľa písmen a) a b),
 >
 > f) materiálové vybavenie.
 >
@@ -378,7 +410,7 @@ Príklad: Obec je osobitným príjemcom pomoci v hmotnej núdzi pre štvorčlenn
 >
 > (7) Dotáciu na podporu rekondičných aktivít podľa odseku 1 písm. a) možno poskytnúť žiadateľovi v príslušnom rozpočtovom roku najviac v sume 10 000 eur. Dotáciu na podporu rekondičných aktivít podľa odseku 1 písm. b) možno poskytnúť v príslušnom rozpočtovom roku najviac v sume 1 394 980 eur.
 
-*Poznámka pod čiarou:* [37] § 2 ods. 3 zákona č. 447/2008 Z. z. o peňažných príspevkoch na kompenzáciu ťažkého zdravotného postihnutia a o zmene a doplnení niektorých zákonov.
+*Poznámka pod čiarou:* [37] § 2 zákona č. 376/2024 Z. z. o integrovanej posudkovej činnosti a o zmene a doplnení niektorých zákonov.
 
 *Poznámka pod čiarou:* [38] § 5 zákona č. 595/2003 Z. z. o dani z príjmov v znení neskorších predpisov.
 
@@ -392,21 +424,23 @@ Príklad: Obec je osobitným príjemcom pomoci v hmotnej núdzi pre štvorčlenn
 
 *Poznámka pod čiarou:* [40] § 4 ods. 1 písm. a) až c) zákona č. 283/2002 Z. z. o cestovných náhradách v znení neskorších predpisov.
 
-*Poznámka pod čiarou:* [41] § 14 ods.10 zákona č. 447/2008 Z. z.
+*Poznámka pod čiarou:* [41] § 3 ods. 7 zákona č. 376/2024 Z. z.
 
 *Poznámka pod čiarou:* [42] Zákon č. 83/1990 Zb. o združovaní občanov v znení neskorších predpisov.
 
 Ustanovenie § 6 upravuje dotáciu na **rekondičné aktivity**, ktorá má dve vecne odlišné vetvy s rozdielnymi pravidlami.
 
-**Prvá vetva (odsek 1 písm. a))** podporuje samostatnosť, nezávislosť a sebestačnosť fyzickej osoby s ťažkým zdravotným postihnutím, ak sa aktivity vykonávajú **mimo jej prirodzeného domáceho prostredia**. Pojem ťažkého zdravotného postihnutia sa preberá z § 2 ods. 3 zákona č. 447/2008 Z. z. (poznámka [37]). Oprávnené výdavky vymedzuje **odsek 2**: osobné náklady zamestnanca podieľajúceho sa na aktivitách vrátane odvodov, cestovné náhrady pre osobu so zdravotným postihnutím, jej sprievodcu a zamestnancov a materiálové vybavenie. Na osobné náklady sa uplatní limit podľa § 3 ods. 11 (**odsek 4**). Dotácia je obmedzená sumou **10 000 eur** na žiadateľa a rok (odsek 7 prvá veta).
+**Zmeny v znení účinnom od 1. 1. 2027:** V porovnaní so znením účinným od 1. 1. 2026 sa prvá vetva výslovne zameriava na **obnovovanie psychickej a fyzickej kondície** a rozšírila sa na **členov spoločnej domácnosti neplnoletej osoby s ťažkým zdravotným postihnutím**; cestovné náhrady možno uhradiť najviac trom takým osobám. Do druhej vetvy pribudli poberatelia **invalidného dôchodku po dovŕšení dôchodkového veku** a legislatívna skratka „dôchodkový vek“ je zavedená v odseku 1 písm. b).
 
-**Druhá vetva (odsek 1 písm. b))** je zameraná na predchádzanie sociálnemu vylúčeniu a obnovu psychickej a fyzickej kondície poberateľov starobného, predčasného starobného alebo výsluhového dôchodku, ktorí **nevykonávajú zárobkovú činnosť** zakladajúcu príjem zo závislej činnosti alebo z podnikania a inej samostatnej zárobkovej činnosti (poznámky [38] a [39]). Podľa **odseku 5** ide o čiastočnú úhradu rekondičných pobytov na území Slovenskej republiky, ktoré žiadateľ musí zabezpečiť **najmenej pre 2 500** takých osôb s trvalým pobytom na Slovensku; príspevok je najviac **100 eur na osobu** a rok. Celková suma dotácie podľa tejto vetvy je v rozpočtovom roku obmedzená na **1 394 980 eur** (odsek 7 druhá veta), čo je strop pre všetkých príjemcov spolu, nie pre jedného žiadateľa – na rozdiel od prvej vety odseku 7, ktorá výslovne hovorí o sume „žiadateľovi“.
+**Prvá vetva (odsek 1 písm. a))** podporuje obnovovanie psychickej a fyzickej kondície 1. fyzickej osoby s ťažkým zdravotným postihnutím spolu s podporou jej samostatnosti, nezávislosti a sebestačnosti a 2. fyzickej osoby, ktorá žije v spoločnej domácnosti s **neplnoletou** osobou s ťažkým zdravotným postihnutím, ak sa aktivity vykonávajú **mimo prirodzeného domáceho prostredia**. Druhý bod tak umožňuje podporiť aj rodičov, súrodencov či iných členov domácnosti dieťaťa s postihnutím; na členov domácnosti dospelej osoby s postihnutím sa druhý bod nevzťahuje. Pojem ťažkého zdravotného postihnutia sa preberá z § 2 ods. 3 zákona č. 447/2008 Z. z. (poznámka [37]). Oprávnené výdavky vymedzuje **odsek 2**: osobné náklady zamestnanca podieľajúceho sa na aktivitách pre osoby podľa odseku 1 písm. a) vrátane odvodov, cestovné náhrady pre osobu s ťažkým zdravotným postihnutím, **najviac pre troch** členov domácnosti podľa druhého bodu, pre sprievodcu osoby s postihnutím a pre zamestnancov a materiálové vybavenie. Na osobné náklady sa uplatní limit podľa § 3 ods. 11 (**odsek 4**). Dotácia je obmedzená sumou **10 000 eur** na žiadateľa a rok (odsek 7 prvá veta).
+
+**Druhá vetva (odsek 1 písm. b))** je zameraná na predchádzanie sociálnemu vylúčeniu a obnovu psychickej a fyzickej kondície poberateľov starobného, predčasného starobného, výsluhového dôchodku alebo invalidného dôchodku po dovŕšení dôchodkového veku, ktorí **nevykonávajú zárobkovú činnosť** zakladajúcu príjem zo závislej činnosti alebo z podnikania a inej samostatnej zárobkovej činnosti (poznámky [38] a [39]). Podľa **odseku 5** ide o čiastočnú úhradu rekondičných pobytov na území Slovenskej republiky, ktoré žiadateľ musí zabezpečiť **najmenej pre 2 500** takých osôb s trvalým pobytom na Slovensku; príspevok je najviac **100 eur na osobu** a rok. Celková suma dotácie podľa tejto vetvy je v rozpočtovom roku obmedzená na **1 394 980 eur** (odsek 7 druhá veta), čo je strop pre všetkých príjemcov spolu, nie pre jedného žiadateľa – na rozdiel od prvej vety odseku 7, ktorá výslovne hovorí o sume „žiadateľovi“.
 
 **Žiadateľom** je podľa **odseku 3** občianske združenie registrované podľa zákona č. 83/1990 Zb. o združovaní občanov s predmetom činnosti v sociálnej oblasti. **Odsek 6** rozširuje okruh žiadateľov pri druhej vetve aj na odborovú organizáciu alebo združenie odborových organizácií; tie podľa § 10 ods. 6 písm. c) nemusia preukazovať, že ich predmet činnosti je v sociálnej oblasti.
 
-Vysoký minimálny počet účastníkov a celkový strop naznačujú, že druhá vetva je koncipovaná pre veľké celoštátne organizácie seniorov či zamestnancov, ktoré zabezpečia hromadné pobyty, kým prvá vetva podporuje menšie projekty organizácií osôb so zdravotným postihnutím. Žiadosť sa predkladá ministerstvu v lehote podľa § 11 ods. 1 a posudzuje ju komisia (§ 12 ods. 1).
+Vysoký minimálny počet účastníkov a celkový strop naznačujú, že druhá vetva je koncipovaná pre veľké celoštátne organizácie seniorov či zamestnancov, ktoré zabezpečia hromadné pobyty, kým prvá vetva podporuje menšie projekty organizácií osôb so zdravotným postihnutím a ich rodín. Žiadosť sa predkladá ministerstvu v lehote podľa § 11 ods. 1 a posudzuje ju komisia (§ 12 ods. 1).
 
-Príklad: Celoštátne združenie dôchodcov zabezpečí týždenné rekondičné pobyty pre 3 000 nepracujúcich poberateľov starobného dôchodku. Môže žiadať o dotáciu najviac 300 000 eur (3 000 × 100 eur), pričom pobyty musia byť na území Slovenskej republiky a účastníci musia mať na Slovensku trvalý pobyt.
+Príklad: Občianske združenie rodín detí s ťažkým zdravotným postihnutím zorganizuje víkendový rekondičný pobyt pre dvanásťročné dieťa s postihnutím, jeho sprievodcu, oboch rodičov a dvoch súrodencov. Z dotácie možno uhradiť cestovné náhrady dieťaťu, sprievodcovi a najviac trom členom domácnosti, osobné náklady zamestnancov, ktorí pobyt vedú, a materiálové vybavenie, spolu najviac do 10 000 eur ročne na žiadateľa.
 
 ### § 7 — Dotácia na podporu členstva v medzinárodnej organizácii v sociálnej oblasti
 
@@ -430,13 +464,13 @@ Príklad: Celoštátne združenie dôchodcov zabezpečí týždenné rekondičn�
 >
 > h) výdavky na prekladateľské služby.
 >
-> (2) Dotáciu na podporu členstva v medzinárodnej organizácii v sociálnej oblasti možno poskytnúť na úhradu výdavkov uvedených v odseku 1 písm. a) a b) žiadateľovi, ktorým je občianske združenie registrované podľa osobitného predpisu,[42] ktorého predmet činnosti je v sociálnej oblasti.
+> (2) Dotáciu na podporu členstva v medzinárodnej organizácii v sociálnej oblasti možno poskytnúť na úhradu výdavkov uvedených v odseku 1 písm. a) a b) žiadateľovi, ktorým je občianske združenie registrované podľa osobitného predpisu,[42] ktorého predmet činnosti je v sociálnej oblasti, alebo profesijná organizácia, ktorá združuje sociálnych pracovníkov a asistentov sociálnej práce.
 >
-> (3) Dotáciu na podporu členstva v medzinárodnej organizácii v sociálnej oblasti možno poskytnúť aj na úhradu výdavkov uvedených v odseku 1 písm. c) až h) žiadateľovi, ktorým je občianske združenie uvedené v odseku 2, ktoré
+> (3) Dotáciu na podporu členstva v medzinárodnej organizácii v sociálnej oblasti možno poskytnúť aj na úhradu výdavkov uvedených v odseku 1 písm. c) až h) žiadateľovi podľa odseku 2, ktorý
 >
 > a) zastupuje svojich členov alebo členov občianskych združení, ktoré združuje v konzultačných orgánoch a pracovných skupinách na národnej a medzinárodnej úrovni a
 >
-> b) má najmenej 50 000 členov alebo zastupuje 50 000 členov občianskych združení, ktoré združuje.
+> b) má najmenej 50 000 členov alebo zastupuje 50 000 členov občianskych združení, ktoré združuje, alebo zabezpečuje medzinárodnú spoluprácu s profesijnými združeniami a vzdelávacími inštitúciami v oblasti sociálnej práce.
 >
 > (4) Na najvyššiu výšku úhrady výdavkov uvedených v odseku 1 písm. c) až e) platí § 3 ods. 11 rovnako.
 >
@@ -456,17 +490,19 @@ Príklad: Celoštátne združenie dôchodcov zabezpečí týždenné rekondičn�
 
 *Poznámka pod čiarou:* [42] Zákon č. 83/1990 Zb. o združovaní občanov v znení neskorších predpisov.
 
-Ustanovenie § 7 podporuje účasť slovenských mimovládnych organizácií v **medzinárodných organizáciách v sociálnej oblasti** a ich zastupovanie v konzultačných štruktúrach. Ide o dotáciu dvojstupňovú: základný rozsah je dostupný každému oprávnenému žiadateľovi, rozšírený rozsah len reprezentatívnym združeniam.
+Ustanovenie § 7 podporuje účasť slovenských mimovládnych organizácií v **medzinárodných organizáciách v sociálnej oblasti** a ich zastupovanie v konzultačných štruktúrach. Ide o dotáciu dvojstupňovú: základný rozsah je dostupný každému oprávnenému žiadateľovi, rozšírený rozsah len žiadateľom spĺňajúcim osobitné podmienky.
 
-**Odsek 1** taxatívne vypočítava výdavky. Písmená a) a b) tvoria **základný rozsah** – členský príspevok a cestovné náhrady podľa zákona č. 283/2002 Z. z. o cestovných náhradách (poznámka [40]) súvisiace s aktivitami medzinárodnej organizácie. Písmená c) až h) tvoria **rozšírený rozsah** – mzdu alebo plat zamestnanca, ktorý priamo zastupuje záujmy členov v konzultačných orgánoch a pracovných skupinách na národnej a medzinárodnej úrovni, odvody, energie, vodné a stočné, telekomunikácie, nájomné a prekladateľské služby; ide teda čiastočne o prevádzkovú podporu.
+**Zmeny v znení účinnom od 1. 1. 2027:** V porovnaní so znením účinným od 1. 1. 2026 môže o dotáciu žiadať aj **profesijná organizácia, ktorá združuje sociálnych pracovníkov a asistentov sociálnej práce**, a pri rozšírenom rozsahu pribudla alternatíva k podmienke 50 000 členov – **zabezpečovanie medzinárodnej spolupráce s profesijnými združeniami a vzdelávacími inštitúciami v oblasti sociálnej práce**.
 
-**Odsek 2** určuje, že o základný rozsah môže žiadať občianske združenie registrované podľa zákona č. 83/1990 Zb. s predmetom činnosti v sociálnej oblasti. Podľa **odseku 3** môže to isté združenie žiadať aj o rozšírený rozsah, ak kumulatívne spĺňa dve podmienky: zastupuje svojich členov (alebo členov združených organizácií) v konzultačných orgánoch a pracovných skupinách na národnej aj medzinárodnej úrovni a má **najmenej 50 000 členov** alebo toľko členov zastupuje prostredníctvom združených organizácií. Splnenie tejto podmienky sa preukazuje čestným vyhlásením (§ 10 ods. 6 písm. e)).
+**Odsek 1** taxatívne vypočítava výdavky. Písmená a) a b) tvoria **základný rozsah** – členský príspevok a cestovné náhrady podľa zákona č. 283/2002 Z. z. o cestovných náhradách (poznámka [40]) súvisiace s aktivitami medzinárodnej organizácie. Písmená c) až h) tvoria **rozšírený rozsah** – mzdu alebo plat zamestnanca, ktorý priamo zastupuje záujmy členov v konzultačných orgánoch a pracovných skupinách na národnej a medzinárodnej úrovni, odvody, energie, vodné a stočné, telekomunikácie, nájomné a prekladateľské služby; ide teda čiastočne o prevádzkovú podporu. Písmeno c) naďalej hovorí o členoch „občianskeho združenia“; pri profesijnej organizácii ho treba vzhľadom na odsek 3 vykladať tak, že sa vzťahuje na zastupovanie jej členov.
+
+**Odsek 2** určuje, že o základný rozsah môže žiadať občianske združenie registrované podľa zákona č. 83/1990 Zb. s predmetom činnosti v sociálnej oblasti alebo profesijná organizácia združujúca sociálnych pracovníkov a asistentov sociálnej práce. Podľa **odseku 3** môže žiadateľ podľa odseku 2 žiadať aj o rozšírený rozsah, ak kumulatívne spĺňa dve podmienky: a) zastupuje svojich členov (alebo členov združených organizácií) v konzultačných orgánoch a pracovných skupinách na národnej aj medzinárodnej úrovni a b) má **najmenej 50 000 členov** alebo toľko členov zastupuje prostredníctvom združených organizácií, **alebo** zabezpečuje medzinárodnú spoluprácu s profesijnými združeniami a vzdelávacími inštitúciami v oblasti sociálnej práce. Druhá alternatíva písmena b) umožňuje dosiahnuť na rozšírený rozsah aj početne menším profesijným subjektom; podmienka zastupovania podľa písmena a) však platí vždy. Splnenie podmienok odseku 3 sa preukazuje čestným vyhlásením (§ 10 ods. 6 písm. e)).
 
 **Odsek 4** viaže osobné náklady na limit podľa § 3 ods. 11. **Odsek 5** stanovuje ročné stropy: 5 000 eur pre žiadateľa podľa odseku 2, z toho najviac 2 500 eur na cestovné náhrady, a 12 000 eur pre žiadateľa podľa odseku 3, z toho najviac 6 000 eur na cestovné náhrady. Vnútorný limit cestovných náhrad zabezpečuje, aby dotácia neslúžila prevažne na úhradu ciest.
 
-Zo súvisiacich ustanovení treba upozorniť na § 10 ods. 6 písm. d), podľa ktorého sa k žiadosti prikladajú doklady o výdavkoch na energie a nájomné za prvý až tretí štvrťrok roka podania žiadosti; vzhľadom na lehotu podľa § 11 ods. 1 (november až december) tak žiadateľ preukazuje skutočnú výšku prevádzkových nákladov, z ktorej možno odvodiť potrebu na nasledujúci rok.
+Zo súvisiacich ustanovení treba upozorniť na § 10 ods. 6 písm. c), podľa ktorého žiadateľ prikladá doklad o tom, že jeho predmet činnosti je v sociálnej oblasti, a na § 10 ods. 6 písm. d), podľa ktorého sa k žiadosti prikladajú doklady o výdavkoch na energie a nájomné za prvý až tretí štvrťrok roka podania žiadosti; vzhľadom na lehotu podľa § 11 ods. 1 (november až december) tak žiadateľ preukazuje skutočnú výšku prevádzkových nákladov, z ktorej možno odvodiť potrebu na nasledujúci rok.
 
-Príklad: Strešná organizácia združujúca regionálne spolky so 60 000 členmi, ktorá vysiela zástupcov do národných pracovných skupín aj do európskej siete, môže žiadať až o 12 000 eur, napríklad 5 000 eur na členský príspevok, 4 000 eur na cesty a zvyšok na mzdu zástupcu a nájomné.
+Príklad: Profesijná organizácia sociálnych pracovníkov s 3 000 členmi, ktorá ich zastupuje v národnej pracovnej skupine aj v európskej profesijnej sieti a organizuje výmenné programy s vysokými školami sociálnej práce v zahraničí, môže žiadať až o 12 000 eur, hoci podmienku 50 000 členov nespĺňa, napríklad 3 000 eur na členský príspevok, 4 000 eur na cesty a zvyšok na mzdu zástupcu a nájomné.
 
 ### § 8 — Dotácia na podporu edičnej činnosti
 
@@ -476,7 +512,11 @@ Príklad: Strešná organizácia združujúca regionálne spolky so 60 000 člen
 >
 > a) tlačených alebo elektronických časopisov v prístupných formátoch, napríklad v Braillovom písme, vo zväčšenej tlači alebo vo zvukovom formáte,
 >
-> b) pravidelných alebo nepravidelných periodík informačno-poradenského charakteru tematicky zameraných na potreby a záujmy fyzických osôb s ťažkým zdravotným postihnutím, fyzických osôb, ktoré dovŕšili dôchodkový vek, bezdomovcov, obetí domáceho násilia a náhradných rodín.
+> b) pravidelných alebo nepravidelných periodík informačno-poradenského charakteru tematicky zameraných na
+>
+> 1. potreby a záujmy fyzických osôb s ťažkým zdravotným postihnutím, fyzických osôb, ktoré dovŕšili dôchodkový vek, bezdomovcov, obetí domáceho násilia a náhradných rodín,
+>
+> 2. výkon sociálnej práce.
 >
 > (2) Dotáciu na podporu edičnej činnosti možno poskytnúť na
 >
@@ -492,7 +532,7 @@ Príklad: Strešná organizácia združujúca regionálne spolky so 60 000 člen
 >
 > f) služby súvisiace s prevádzkou elektronických časopisov a periodík.
 >
-> (3) Dotáciu na podporu edičnej činnosti možno poskytnúť žiadateľovi, ktorým je občianske združenie registrované podľa osobitného predpisu,[42] ktorého predmet činnosti je v sociálnej oblasti, alebo žiadateľovi podľa § 3 ods. 2 a má registráciu na vydávanie časopisov alebo periodík. Registrácia na vydávanie časopisov alebo periodík podľa prvej vety sa nevyžaduje, ak žiadateľ žiada o dotáciu na podporu edičnej činnosti na úhradu výdavkov súvisiacich s tvorbou a vydávaním
+> (3) Dotáciu na podporu edičnej činnosti možno poskytnúť žiadateľovi, ktorým je občianske združenie registrované podľa osobitného predpisu,[42] ktorého predmet činnosti je v sociálnej oblasti, profesijná organizácia, ktorá združuje sociálnych pracovníkov a asistentov sociálnej práce, alebo žiadateľovi podľa § 3 ods. 2 a má registráciu na vydávanie časopisov alebo periodík. Registrácia na vydávanie časopisov alebo periodík podľa prvej vety sa nevyžaduje, ak žiadateľ žiada o dotáciu na podporu edičnej činnosti na úhradu výdavkov súvisiacich s tvorbou a vydávaním
 >
 > a) elektronických časopisov alebo periodík,
 >
@@ -510,17 +550,21 @@ Príklad: Strešná organizácia združujúca regionálne spolky so 60 000 člen
 
 *Poznámka pod čiarou:* [42] Zákon č. 83/1990 Zb. o združovaní občanov v znení neskorších predpisov.
 
-Ustanovenie § 8 podporuje **edičnú činnosť** zameranú na skupiny, ktorých informačné potreby bežné médiá pokrývajú nedostatočne. Odsek 1 vymedzuje dva typy podporovaných titulov: a) tlačené alebo elektronické časopisy v **prístupných formátoch** (príkladmo Braillovo písmo, zväčšená tlač, zvukový formát) a b) pravidelné alebo nepravidelné periodiká **informačno-poradenského charakteru** zamerané na potreby osôb s ťažkým zdravotným postihnutím, osôb, ktoré dovŕšili dôchodkový vek, bezdomovcov, obetí domáceho násilia a náhradných rodín. Výpočet cieľových skupín v písm. b) je uzavretý, výpočet formátov v písm. a) demonštratívny.
+Ustanovenie § 8 podporuje **edičnú činnosť** zameranú na skupiny, ktorých informačné potreby bežné médiá pokrývajú nedostatočne, a na odbornú oblasť sociálnej práce.
+
+**Zmeny v znení účinnom od 1. 1. 2027:** V porovnaní so znením účinným od 1. 1. 2026 možno podporiť aj periodiká zamerané na **výkon sociálnej práce** (odsek 1 písm. b) druhý bod) a medzi žiadateľov pribudla **profesijná organizácia, ktorá združuje sociálnych pracovníkov a asistentov sociálnej práce** (odsek 3).
+
+Odsek 1 vymedzuje dva typy podporovaných titulov: a) tlačené alebo elektronické časopisy v **prístupných formátoch** (príkladmo Braillovo písmo, zväčšená tlač, zvukový formát) a b) pravidelné alebo nepravidelné periodiká **informačno-poradenského charakteru** tematicky zamerané buď na potreby osôb s ťažkým zdravotným postihnutím, osôb, ktoré dovŕšili dôchodkový vek, bezdomovcov, obetí domáceho násilia a náhradných rodín (prvý bod), alebo na výkon sociálnej práce (druhý bod). Druhý bod otvára podporu odborným titulom určeným sociálnym pracovníkom a asistentom sociálnej práce, ktoré nemusia byť adresované priamo cieľovým skupinám. Výpočet tém v písm. b) je uzavretý, výpočet formátov v písm. a) demonštratívny.
 
 **Odsek 2** vymedzuje oprávnené výdavky: osobné náklady zamestnancov podieľajúcich sa na tvorbe a vydávaní vrátane odvodov, kancelársky materiál a tlačiarenské služby a služby spojené s prevádzkou elektronických titulov. Osobné náklady podliehajú limitu podľa § 3 ods. 11 (**odsek 4**).
 
-**Odsek 3** upravuje žiadateľov. Žiadať môže občianske združenie registrované podľa zákona č. 83/1990 Zb. s predmetom činnosti v sociálnej oblasti alebo žiadateľ podľa § 3 ods. 2, teda neverejný poskytovateľ sociálnej služby alebo akreditovaná osoba vykonávajúca opatrenia sociálnoprávnej ochrany detí a sociálnej kurately. Podmienkou je **registrácia na vydávanie** časopisov alebo periodík, ktorá sa však nevyžaduje pri elektronických tituloch a pri tituloch v Braillovom písme, vo zväčšenej tlači alebo vo zvukovom formáte. Výnimka zohľadňuje, že tieto formy sa spravidla nešíria ako bežná periodická tlač. Doklad o registrácii je prílohou podľa § 10 ods. 6 písm. b); ďalšou prílohou je jeden kus titulu vydaného v roku podania žiadosti v tlačenom alebo zvukovom formáte (§ 10 ods. 6 písm. f)), ktorý umožňuje komisii posúdiť kvalitu a zameranie.
+**Odsek 3** upravuje žiadateľov. Žiadať môže občianske združenie registrované podľa zákona č. 83/1990 Zb. s predmetom činnosti v sociálnej oblasti, profesijná organizácia združujúca sociálnych pracovníkov a asistentov sociálnej práce alebo žiadateľ podľa § 3 ods. 2, teda neverejný poskytovateľ sociálnej služby alebo akreditovaná osoba vykonávajúca opatrenia sociálnoprávnej ochrany detí a sociálnej kurately. Zákon nespája jednotlivých žiadateľov s konkrétnou témou podľa odseku 1, takže profesijná organizácia nie je obmedzená len na periodiká o výkone sociálnej práce. Podmienkou je **registrácia na vydávanie** časopisov alebo periodík, ktorá sa však nevyžaduje pri elektronických tituloch a pri tituloch v Braillovom písme, vo zväčšenej tlači alebo vo zvukovom formáte. Výnimka zohľadňuje, že tieto formy sa spravidla nešíria ako bežná periodická tlač. Doklad o registrácii je prílohou podľa § 10 ods. 6 písm. b); ďalšími prílohami sú doklad o predmete činnosti v sociálnej oblasti (§ 10 ods. 6 písm. c)) a jeden kus titulu vydaného v roku podania žiadosti v tlačenom alebo zvukovom formáte (§ 10 ods. 6 písm. f)), ktorý umožňuje komisii posúdiť kvalitu a zameranie.
 
 **Odsek 5** obmedzuje dotáciu sumou **30 000 eur** na žiadateľa a rok.
 
 Výkladovo je významné, že dotácia smeruje na „tvorbu a vydávanie“, a teda pokrýva celý redakčný a výrobný cyklus, nie iba tlač. Výpočet výdavkov v odseku 2 je však uzavretý: výdavky, ktoré pod žiadne z písmen a) až f) nespadajú, nemožno z tejto dotácie uhradiť, a pri položkách na hranici (napríklad náklady na rozširovanie titulu) bude rozhodujúce ich vymedzenie v zmluve podľa § 13.
 
-Príklad: Občianske združenie osôb so zrakovým postihnutím vydáva mesačník vo zvukovom formáte. Nepotrebuje registráciu na vydávanie periodík, k žiadosti však priloží jeden kus nosiča s vydaním z bežného roka a môže žiadať o úhradu mzdy redaktora a nákladov na výrobu do 30 000 eur ročne.
+Príklad: Profesijná organizácia sociálnych pracovníkov vydáva štvrťročný elektronický odborný časopis o metódach sociálnej práce. Registráciu na vydávanie periodík nepotrebuje, pretože ide o elektronický titul, a môže žiadať o úhradu odmien autorov a redaktora z dohôd a služieb spojených s prevádzkou elektronického časopisu do 30 000 eur ročne.
 
 ### § 9 — Dotácia na podporu humanitárnej pomoci
 
